@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f6f1">
+  <meta name="theme-color" content="#0b1020">
   <meta name="description" content="A practical guide to choosing a phone around how you use it, what you want to spend, and what feels right in your hand.">
   <title>Phone buying guide — Galaxy world</title>
   <style>
@@ -214,6 +214,105 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  
+    /* Midnight galaxy theme */
+    :root {
+      color-scheme: dark;
+      --paper: #0b1020;
+      --white: #151e33;
+      --ink: #f3f5ff;
+      --quiet: #b9c3d9;
+      --muted: #b9c3d9;
+      --line: #2c3853;
+      --blue: #a99bff;
+      --blue-dark: #c4baff;
+      --lime: #c8f36f;
+    }
+    html { scroll-padding-top: 7.5rem; }
+    body {
+      background: radial-gradient(ellipse at 82% 0%, rgba(105,91,255,.12), transparent 34rem), var(--paper);
+      color: var(--ink);
+    }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus-visible {
+      outline-color: var(--blue); outline-offset: 4px;
+    }
+    .topline { background: #121a2e; border-color: var(--line); color: #c8d0e4; }
+    .topline a { color: var(--lime); }
+    .header, .site-header {
+      position: sticky; top: 0; z-index: 1000; isolation: isolate;
+      border-color: var(--line); background: rgba(11,16,32,.96);
+      -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+      box-shadow: 0 1px 0 rgba(255,255,255,.06), 0 12px 32px rgba(3,7,18,.18);
+    }
+    .brand-symbol path:first-child { fill: var(--blue) !important; }
+    .brand-symbol path:nth-child(2) { fill: var(--lime) !important; }
+    .brand-mark::after { background: var(--lime) !important; }
+    .button, .add-button {
+      color: #111426; background: var(--blue); border-color: var(--blue);
+      transition: transform .22s ease, box-shadow .22s ease, background-color .22s ease, border-color .22s ease, color .22s ease;
+    }
+    .button:hover, .add-button:hover { color: #111426; background: var(--blue-dark); border-color: var(--blue-dark); }
+    .button-secondary, .button-light { color: var(--ink); background: transparent; border-color: #68738e; }
+    .button-secondary:hover, .button-light:hover { color: #111426; background: var(--lime); border-color: var(--lime); }
+    .brand-section, .decision-section, .help-band { background: #121a2e; border-color: var(--line); }
+    .price-notice { background: #182334; border-color: #45553c; border-left-color: var(--lime); }
+    .price-notice p, .price-notice strong { color: #dbe3d1; }
+    .product, .visit-card, .form-panel, .bag-dialog, .detail-dialog, .bag-item {
+      background: #151e33; color: var(--ink); border-color: var(--line);
+    }
+    .product-photo, .product-visual { background: #10182b; border-color: var(--line); }
+    .product-body { border-color: var(--line); }
+    .field input, .field select, .money-input, .search, .select, .colour-input, .notes, .message-preview {
+      color: var(--ink); background: #0e172a; border-color: #47536e;
+    }
+    .field input::placeholder, .search::placeholder, .notes::placeholder { color: #9ba8c2; }
+    .money-input span, .field small, .form-intro, .form-actions p, .section-intro,
+    .hero-copy, .intro-copy, .about-copy > p, .about-facts p, .product-variant,
+    .variant, .reference-color, .pricing-note, .catalogue-footnote, .step p,
+    .principle p, .decision-aside > p:not(.eyebrow), .aside-note, .check-item p,
+    .faq-grid .faq-aside p, .faq-contact, .visit-card p, .section-heading > p,
+    .hero-note, .hero-intro p, .visit-copy p { color: var(--quiet); }
+    .result { background: #171b3b; border-left-color: var(--blue); }
+    .result p { color: #d8ddf5; }
+    .brand-filter { color: var(--ink); border-color: #46526c; background: #10182b; }
+    .brand-filter:hover { color: var(--ink); background: #1d2941; }
+    .brand-filter[aria-pressed="true"] { color: #111426; border-color: var(--lime); background: var(--lime); }
+    .visit-band { background: linear-gradient(110deg, #c8f36f, #ace66c); color: #142017; }
+    .visit-band .eyebrow, .visit-band .visit-copy p { color: #344423; }
+    .visit-band .button { color: #f3f5ff; background: #151e33; border-color: #151e33; }
+    .visit-band .button:hover { color: #111426; background: var(--blue); border-color: var(--blue); }
+    .badge-mark, .pin-mark, .pin-icon { background: var(--lime); color: #111426; }
+    .stock-note, .recipient-note, .noscript { background: #302a1b; border-color: #665a33; color: #f3dfa0; }
+    .bag-bar { background: rgba(8,13,25,.97); color: var(--ink); border-color: var(--line); box-shadow: 0 -8px 30px rgba(0,0,0,.28); }
+    .bag-bar p, .bag-bar strong { color: var(--ink); }
+    .bag-bar .button { color: #111426; background: var(--lime); border-color: var(--lime); }
+    .bag-item { border-radius: 6px; }
+    .dialog-header, .dialog-bottom { background: #10182b; border-color: var(--line); }
+    .dialog-bottom .button { color: #101426; background: var(--lime); border-color: var(--lime); }
+    .dialog-bottom .button:hover { background: #d8ff8e; border-color: #d8ff8e; }
+    .close-button { color: var(--ink); border-color: #596682; }
+    .close-button:hover, .quantity button { color: var(--ink); background: #26324b; }
+    dialog::backdrop { background: rgba(2,5,15,.78); backdrop-filter: blur(5px); }
+    .toast { color: var(--ink); background: #151e33; border-color: var(--line); }
+    .footer { background: #070b16; color: #f3f5ff; }
+    .footer-brand, .footer .footer-link { color: #f3f5ff; }
+    .footer .button { color: #111426; background: var(--lime); border-color: var(--lime); }
+    .footer .button:hover { color: #111426; background: #d8ff8e; border-color: #d8ff8e; }
+    .footer-bottom { border-color: #29334a; }
+    .product, .product-card, .visit-card, .product-visual, .button, .add-button {
+      transition-timing-function: cubic-bezier(.2,.72,.2,1);
+    }
+    .product-card, .product { transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease; }
+    .product-visual img, .product-photo img { transition: transform .45s ease; }
+    @media (hover: hover) {
+      .product-card:hover, .product:hover { transform: translateY(-3px); box-shadow: 0 16px 38px rgba(0,0,0,.22); }
+      .product-card:hover img, .product:hover .product-photo img { transform: scale(1.035); }
+      .button:hover, .add-button:hover { transform: translateY(-1px); }
+    }
+    @media (max-width: 760px) { html { scroll-padding-top: 8.5rem; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
     }
   </style>
 </head>
@@ -447,5 +546,7 @@
       });
     })();
   </script>
+
+
 </body>
 </html>
